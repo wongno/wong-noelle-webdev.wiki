@@ -49,7 +49,7 @@ My web app allows users to search recipes based off of ingredient, type of food,
 
 2. Users can share and suggest recipes to others users of the app
 
-<h1>User to Domain Relationships</h1>
+<h1>User to Domain Object Relationships</h1>
 
 1. Users can create recipes
 
