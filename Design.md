@@ -10,9 +10,11 @@
 
 <h1>Users</h1>
 
-1. An Animal Shelter with animals they want to put up for adoption. They have a location, name, description, and a list of animals available for adoption.
+There are two types of users: Animal Shelter and Adopter. Each has an id, location, email, and phone number.
 
-2. Adopter, or a person would like to adopt an animal. They have a name location, name, bio, age.
+1. An Animal Shelter has a list of animals they want to put up for adoption, a description, and a name.
+
+2. An Adopter, or a person would like to adopt an animal, has a list of animals they are interested in adopting, a firstName, a lastName, an age, and a bio.
 
 <h1>User to User Relation</h1>
 
