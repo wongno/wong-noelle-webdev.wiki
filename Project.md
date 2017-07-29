@@ -1,62 +1,49 @@
 <h1> Project Description </h1>
-As a college student, I don’t have a lot of time or money to cook meals.  For a while I was living off of my school’s dining hall; however, when I moved into an apartment, I was finally forced to cook for myself.  At first, I was too afraid to cook and when I did cook, it was the same dish over and over again.  I know many other students, who haven’t had to cook for themselves, also share this problem with me and now struggle with making proper meals for themselves.  We don’t have to be “starving” college students, living off of cup ramen or the same simple dishes every day.  Although it seems intimidating, cooking should be accessible for everyone.  Everyone can make healthy, affordable meals from scratch.  Whether they have a full kitchen, or a microwave, a few ingredients, or a fridge full of food, college students should be able to cook for themselves.  
+Humane societies and animal shelters are filled with many animals who need homes and people to care for them.  People typically do not opt for adoption when looking for a pet, but those who do typically begin their adoption search by looking for animals online before going to shelters.  Consequently, a huge aspect of adopting an animals is the animal’s online presence.  If the pet doesn’t have attractive photos or detailed information about its physical or personality traits, it is less likely to get adopted.  Additionally, the process of adopting animals can take a lot of time, which may deter people from wanting to adopt as well. Due to this, many great animals are left in shelters, without homes.
 
-My web app allows users to search recipes based off of ingredient, type of food, difficulty, and course type, so it caters to the user’s tastes, skill level, and what’s available for them. Users can share recipes with each other and also upload original ones.  Users will have personalized profiles where they can keep track of their improvement with cooking with a history of the food they have been making.  This additionally promotes users to try new recipes, so they don’t cook the same dish every day.   Additionally, users can create grocery lists for ingredients they’ll need throughout the week.  Users can also keep track of which recipes they have tried, so that they can use them again or leave comments with tips.  Users can document their cooking by uploading photos to share them with others.  Overall, with all of these tools, users can slowly gain confidence in their cooking skills and learn to love cooking.  I will utilize the Spoonacular API.
+My Web app aims to remedy this by creating a social, profile website for adoptable animals that can be used by people looking for adoptable pets or those who are putting their animals up for adoption.  Specifically, users or organizations who wish to put up animals for adoption can easily do so by creating an attractive, customizable animal profile.  For example, when creating an animal profile, users have the option to upload multiple photos and videos of that animal.  Additionally each profile would have required information about the current location of the animal, its age, breed, gender, and many other details.  This enables other users to easily search for adoptable animals in their area.  Users who are looking to adopt will have profiles about their own location, living space, other pets, and more.  This allows users and organizations to share information more quickly and effectively to speed up the adoption process.  Users can also easily keep track of which animals they are interested in adopting by flagging them.  Once flagged, shelters in charge of that animal will be notified and they can look at the users profile to contact them. I will utilize the Petfinder API.
+
 <h1> Domain Objects </h1>
 
-1. Recipes the users will use
+1. Animals which could be any sort of animal: dog, cat, bird, rabbit, other, id, location, name, age, gender
 
-2. Ingredients that are used for each recipe
+2. Dogs, are a kind of animal, which come with a name, age, size, breed, gender, location
 
-3. Reviews written about the recipes
+3. Animal Profile: which consists of the animal’s description, photos, and videos.
 
 <h1> Users </h1>
 
-1. College student like myself, who knows very little about cooking
+1. An Animal Shelter with animals they want to put up for adoption. They have a location, name, description, and a list of animals available for adoption.
 
-2.  A second potential user is a chef, who would like to share their recipes with others
+2.  A Humane Society who would like to put animals up for adoption.
 
-3. A parent trying to create quick and easy meals for their busy kids.
+3. A person would like to adopt an animal. They have a name location, name, bio, age.
 
 <h1>Goals</h1>
-<h2>Chefs</h2>
+<h2>Animal Shelter</h2>
+1. An animal shelter can create profiles for each of its animals it wants to put up for adoption.  They can also contact those who show interest in adopting their animals. They can add and remove animals as necessary.
 
-1. Upload recipes
+<h2>Humane Society</h2>
+2. A humane society can create profiles for each of its animals it wants to put up for adoption.  They can also contact those who show interest in adopting their animals. They can add and remove animals as necessary.
 
-2. Share tips and experiences with others
-
-3. Promote themselves
-
-<h2>College Students</h2>
-
-1. Try new recipes
-
-2. Cook within their budget and with available tools
-
-3. Gain confidence in cooking
-
-<h2>Parents</h2>
-
-1. Organize their weekly cooking
-
-2. Discover new recipes
-
-3. Improve cooking skills
+<h2>Adopter</h2>
+3. A person can search and find animals they are interesting in adopting.  They can contact the shelter that houses them. They can un-flag animals they are not interested in.
 
 <h1>User to User Relationships</h1>
 
-1. Chefs can leave comments on the recipes uploaded by another user’s recipes with suggestions
+1. Shelters can contact users interested in a specific animal
 
-2. Users can share and suggest recipes to others users of the app
+2. Users can contact shelters
 
 <h1>User to Domain Object Relationships</h1>
 
-1. Users can create recipes
+1. Users can mark which animal profiles they are interested in 
 
-2. Users can create reviews
+2. Shelters can add or removed animal profiles
 
 <h1>Domain Object to Domain Object Relationship</h1>
 
-1. Recipes consist of ingredients, cooking ingredients, and instructions
+1. Each animal has 1 animal profile associated with it
 
-2. Recipes will have many reviews
+2. Animals are made of up dogs, cats, birds, rabbits, and others
+
